@@ -126,9 +126,79 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="academics\AcademicsMenu.cpp" />
+    <ClCompile Include="academics\Course.cpp" />
+    <ClCompile Include="academics\CourseManager.cpp" />
+    <ClCompile Include="academics\Department.cpp" />
+    <ClCompile Include="academics\DepartmentManager.cpp" />
+    <ClCompile Include="academics\Enrollment.cpp" />
+    <ClCompile Include="academics\EnrollmentManager.cpp" />
+    <ClCompile Include="academics\Programme.cpp" />
+    <ClCompile Include="academics\ProgrammeManager.cpp" />
+    <ClCompile Include="academics\Semester.cpp" />
+    <ClCompile Include="academics\SemesterManager.cpp" />
+    <ClCompile Include="common\DBConnection.cpp" />
+    <ClCompile Include="common\Input.cpp" />
+    <ClCompile Include="common\Login.cpp" />
+    <ClCompile Include="common\Person.cpp" />
+    <ClCompile Include="common\PersonManager.cpp" />
+    <ClCompile Include="common\User.cpp" />
+    <ClCompile Include="common\UserManager.cpp" />
     <ClCompile Include="main.cpp">
       <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir);C:\mysql-connector-c++-26.10.0-winx64\include</AdditionalIncludeDirectories>
     </ClCompile>
+    <ClCompile Include="people\AdminStaff.cpp" />
+    <ClCompile Include="people\AdminStaffManager.cpp" />
+    <ClCompile Include="people\Faculty.cpp" />
+    <ClCompile Include="people\FacultyManager.cpp" />
+    <ClCompile Include="people\PeopleMenu.cpp" />
+    <ClCompile Include="people\Student.cpp" />
+    <ClCompile Include="people\StudentManager.cpp" />
+    <ClCompile Include="records\Fee.cpp" />
+    <ClCompile Include="records\FeeManager.cpp" />
+    <ClCompile Include="records\Grade.cpp" />
+    <ClCompile Include="records\GradeManager.cpp" />
+    <ClCompile Include="records\GraduationReport.cpp" />
+    <ClCompile Include="records\Payment.cpp" />
+    <ClCompile Include="records\PaymentManager.cpp" />
+    <ClCompile Include="records\RecordsMenu.cpp" />
+    <ClCompile Include="records\Transcript.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="academics\AcademicsMenu.h" />
+    <ClInclude Include="academics\Course.h" />
+    <ClInclude Include="academics\CourseManager.h" />
+    <ClInclude Include="academics\Department.h" />
+    <ClInclude Include="academics\DepartmentManager.h" />
+    <ClInclude Include="academics\Enrollment.h" />
+    <ClInclude Include="academics\EnrollmentManager.h" />
+    <ClInclude Include="academics\Programme.h" />
+    <ClInclude Include="academics\ProgrammeManager.h" />
+    <ClInclude Include="academics\Semester.h" />
+    <ClInclude Include="academics\SemesterManager.h" />
+    <ClInclude Include="common\DBConnection.h" />
+    <ClInclude Include="common\Input.h" />
+    <ClInclude Include="common\Login.h" />
+    <ClInclude Include="common\Person.h" />
+    <ClInclude Include="common\PersonManager.h" />
+    <ClInclude Include="common\User.h" />
+    <ClInclude Include="common\UserManager.h" />
+    <ClInclude Include="people\AdminStaff.h" />
+    <ClInclude Include="people\AdminStaffManager.h" />
+    <ClInclude Include="people\Faculty.h" />
+    <ClInclude Include="people\FacultyManager.h" />
+    <ClInclude Include="people\PeopleMenu.h" />
+    <ClInclude Include="people\Student.h" />
+    <ClInclude Include="people\StudentManager.h" />
+    <ClInclude Include="records\Fee.h" />
+    <ClInclude Include="records\FeeManager.h" />
+    <ClInclude Include="records\Grade.h" />
+    <ClInclude Include="records\GradeManager.h" />
+    <ClInclude Include="records\GraduationReport.h" />
+    <ClInclude Include="records\Payment.h" />
+    <ClInclude Include="records\PaymentManager.h" />
+    <ClInclude Include="records\RecordsMenu.h" />
+    <ClInclude Include="records\Transcript.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
